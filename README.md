@@ -55,12 +55,12 @@ Previously: Frontend Developer at a Digital Agency (2022-2023) and IT Support at
 
 | Project | Description | Stack | Links |
 |---|---|---|---|
-| **Portfolio** | My personal portfolio, responsive, bilingual and with dark/light theme | Next.js, TypeScript, Tailwind, Framer Motion | [Repo](https://github.com/PpedroSoeiroo/Portfolio) - [Live](https://portfoliopedrosoeiro-dev.vercel.app/) |
+| **Portfolio** | Personal portfolio with a living-terminal design in black and gold, PT/EN language toggle and resume download per language. | Next.js, TypeScript, Tailwind, Framer Motion | [Repo](https://github.com/PpedroSoeiroo/Portfolio) - [Live](https://portfolio-pedro-soeiro.vercel.app/) |
 | **SocialPulse** | Social media dashboard with metrics from multiple platforms and AI trend analysis | React, Node.js, Express, OpenAI, WebSocket | [Repo](https://github.com/PpedroSoeiroo/SocialPulse) |
-| **Barba Real** | Website for a barbershop, with services, scheduling and WhatsApp contact | React, Next.js, Tailwind | [Live on portfolio](https://portfoliopedrosoeiro-dev.vercel.app/) |
-| **Task List MicroSaaS** | Task manager as a MicroSaaS, with auth and database | Next.js, TypeScript, Supabase | [Live on portfolio](https://portfoliopedrosoeiro-dev.vercel.app/) |
+| **Barba Real** | Website for a barbershop, with services, scheduling and WhatsApp contact | React, Next.js, Tailwind | [Live on portfolio](https://portfolio-pedro-soeiro.vercel.app/) |
+| **Task List MicroSaaS** | Task manager as a MicroSaaS, with auth and database | Next.js, TypeScript, Supabase | [Live on portfolio](https://portfolio-pedro-soeiro.vercel.app/) |
 | **IntegraTech Website** | Institutional website for IntegraTech, my company | HTML, CSS, JavaScript | [Repo](https://github.com/PpedroSoeiroo/site-integratech) |
-| **CineSeries** | Movie and series catalog with REST API, in development | Node.js, Express, MongoDB | [Live on portfolio](https://portfoliopedrosoeiro-dev.vercel.app/) |
+| **CineSeries** | Movie and series catalog with REST API, in development | Node.js, Express, MongoDB | [Live on portfolio](https://portfolio-pedro-soeiro.vercel.app/) |
 
 More projects on my portfolio: landing pages NutriZen and Erika Leticia, Snake Game and a digital menu.
 
@@ -83,6 +83,6 @@ More projects on my portfolio: landing pages NutriZen and Erika Leticia, Snake G
 ## Connect with me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pedro-baruc-pinto-soeiro-76217a26b)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfoliopedrosoeiro-dev.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-pedro-soeiro.vercel.app/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:soeiropedro98@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PpedroSoeiroo)
